@@ -1,0 +1,3 @@
+- Create a functional menu system that isn't an unoptimized mess
+- Refactor all old codes to be more clean and so they follow a more professional coding standard
+- Create an options menu that at the very least allows for the music to be muted
